@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-color: #28397a;
+    color: #fdf4e6;
+}
+
+h1 {
+    margin-bottom: 0px;
+}
+
+.calculator {
+    width: 200px;
+    height: 300px;
+}
+
+.screen {
+    text-align: right;
+    font-size: 30px;
+    padding: 7px;
+    overflow-x: auto;
+    white-space: nowrap;
+    background-color: #111938;
+    border-top-left-radius: 10%;
+    border-top-right-radius: 10%;
+}
+.screen::-webkit-scrollbar {
+    display: none;
+}
+
+.list-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+button {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #28397a;
+}
+
+.border1-btn {
+    border-bottom-left-radius: 10px;
+}
+
+.border2-btn {
+    border-bottom-right-radius: 10px;
+}
+
+button:hover {
+    background-color: rgb(210, 208, 208);
+}
+
+button:active {
+    background-color: #28397a;
+    color: #fdf4e6;
+}
